@@ -1,4 +1,4 @@
 # Terms of Service
 
 1.1 Eligibility
-Except as expressly provided otherwise on the Site, the Services are intended for persons above the age to consent to processing in their region (e.g., 13 in the US, 16 in the EU, no minimum age in ANZ, etc.), however, you must be at least 18 to make purchases or submit content to Unity. If you are under the age of 18 or whatever is the age of legal majority where you access the Services, you may purchase access to the Services only with the involvement of your legal guardian, and you represent and warrant that your legal guardian has read, understood and agreed to this Agreement.
+The Services are intended for persons above the age to consent to processing in their region. If you are under the age of 18 or whatever is the age of legal majority where you access the Services, you may purchase access to the Services only with the involvement of your legal guardian, and you represent and warrant that your legal guardian has read, understood and agreed to this Agreement.
